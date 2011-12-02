@@ -4,32 +4,32 @@ Please add content! :-) (this is a placeholder).
 
 # Contents[](#Contents)
 
-[ProposedFeaturesAndImprovements](./ProposedFeaturesAndImprovements)
+[ProposedFeaturesAndImprovements]
 
-[TardisArchitecture](./TardisArchitecture)
+[TardisArchitecture]
 
-[ParameterSets](./ParameterSets)
+[ParameterSets]
 
 Storing Sample Information
 
-[EmbargoPeriods](./EmbargoPeriods)
+[EmbargoPeriods]
 
-[IngestionOptions](./IngestionOptions)
+[IngestionOptions]
 
-[CodeAndDocumentationStandards](./CodeAndDocumentationStandards)
+[CodeAndDocumentationStandards]
 
 Security
 
--   [AuthorisationEngineAlt](./AuthorisationEngineAlt)
--   [AuthenticationEngine](./AuthenticationEngine)
+-   [AuthorisationEngineAlt]
+-   [AuthenticationEngine]
 
 Testing
 
--   [ScalabilityTesting](./ScalabilityTesting)
+-   [ScalabilityTesting]
 
 Searching
 
--   [GenericSearchWithModules](./GenericSearchWithModules)
--   [FormattedSearchResults](./FormattedSearchResults)
+-   [GenericSearchWithModules]
+-   [FormattedSearchResults]
 
-[Product Governance](./ProductGovernance)
+[ProductGovernance]
