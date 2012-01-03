@@ -4,7 +4,7 @@ Please add content! :-) (this is a placeholder).
 
 # Contents[](#Contents)
 
-[ProposedFeaturesAndImprovements](./ProposedFeaturesAndImprovements)
+[[ProposedFeaturesAndImprovements]]
 
 [TardisArchitecture](./TardisArchitecture)
 
