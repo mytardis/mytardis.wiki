@@ -1,35 +1,3 @@
-# Introduction[](#Introduction)
+Welcome to the MyTardis GitHub repository. This wiki contains information for developers, ideas about features under development, and information about the MyTardis community itself. For installation instructions, user documentation and documentation of existing features, see <http://mytardis.readthedocs.org/en/latest/index.html>
 
-Please add content! :-) (this is a placeholder).
-
-# Contents[](#Contents)
-
-[[ProposedFeaturesAndImprovements]]
-
-[[TardisArchitecture]]
-
-[[ParameterSets]]
-
-Storing Sample Information
-
-[[EmbargoPeriods]]
-
-[[IngestionOptions]]
-
-[[CodeAndDocumentationStandards]]
-
-Security
-
--   [[AuthorisationEngineAlt]]
--   [[AuthenticationEngine]]
-
-Testing
-
--   [[ScalabilityTesting]]
-
-Searching
-
--   [[GenericSearchWithModules]]
--   [[FormattedSearchResults]]
-
-[[ProductGovernance]]
+As of early 2012, the MyTardis community consists of developers from Monash University, VeRSI, RMIT University, University of QUeensland, Latrobe University, the Australian Synchrotron, and probably others. New developers are welcome: join the mailing list at <http://groups.google.com/group/tardis-devel>
