@@ -1,3 +1,4 @@
+**_Issue under discussion (January 2012)**
 The "Tardis ruggedisation" and Microtardis projects have uncovered a need:
  * Tardis is populated with data that comes from upstream sources
  * These upstream sources can become unavailable for a variety of reasons (servers down, authentication breaks, script failure...)
