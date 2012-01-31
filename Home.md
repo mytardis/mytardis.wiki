@@ -12,5 +12,16 @@ As of early 2012, the MyTardis community consists of developers from Monash Univ
  * RMIT "MicroTardis" - microscopy/microanalysis
  * University of Queensland - microscopy/microanalysis
 
+### Filters
+Filters extract metadata from ingested data files. If MyTardis "supports" a data file format, it means there is a filter for it.
+
+ * Microscopy
+   * FEI Quanta 200 (.tif)
+   * FEI Nova NanoSEM 200 (.tif)
+   * EDAX Genesis spectrum file (.spc)
+   * Moran Scientific spectrum file (.spt)
+   * Philips XL30 (.tif) - _under development as of January 2012_
+ * _to be completed_
+
 ### Ideas under development
  * [[Status reporting]]
