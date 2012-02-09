@@ -23,5 +23,10 @@ Filters extract metadata from ingested data files. If MyTardis "supports" a data
    * Philips XL30 (.tif) - _under development as of January 2012_
  * _to be completed_
 
+### Apps
+Tardis apps are native Django apps which provide chunks of functionality. This is how Tardis can cater to different disciplines, institutions or workflows without containing all the code for everyone in a single download.
+
+* [[List of apps]]
+
 ### Ideas under development
  * [[Status reporting]]
