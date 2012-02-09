@@ -32,6 +32,6 @@ Some non-core apps live in the main Github repository. Others (especially skins)
 :* Initiates file transfers back to other MyTardis institutions at researchers' home institutions.
 :* ''to be completed''
 ;Transfer
-:Developed under the Tardis Ruggedisation project, primarily for users of the Synchrotron at Monash University, but useful in other contexts.
+:Developed under the Tardis Ruggedisation project, primarily for users of the Synchrotron at Monash University, but useful in other contexts. In development as of February 2012.
 :Major features:
 :* Display the status of file transfers (requested, queued, in progress, finished)
