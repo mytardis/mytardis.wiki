@@ -5,7 +5,9 @@ Tardis apps are native Django apps which provide chunks of functionality. This i
 == Core apps ==
 Core apps are included in the default download.
 
-* ''... to be completed''
+; Equipment
+: ''... to be completed''
+
 
 == Non-core apps ==
 Some non-core apps live in the main Github repository. Others (especially skins) live in institutional source code repositories.
