@@ -28,9 +28,8 @@ Filters extract metadata from ingested data files. If MyTardis "supports" a data
 |:--|:--|:--
 |**Experiment/dataset organisation**
 |Create experiment and dataset manually | Core |
-|Select files to ingest from staging area| Core |
 |**Access control**
-|Manage group ACLs per experiment| Core
+|Group management, ACLs per experiment| Core
 |Make experiment public within MyTardis | Core
 |Publish to tardis.edu.au | ?
 |Publish to Research Data Australia | ?
@@ -38,15 +37,28 @@ Filters extract metadata from ingested data files. If MyTardis "supports" a data
 |**Metadata**
 |Define custom schemas | Core
 |Apply filters to extract metadata | Core
-|Microscopy-specific filters| MicroTardis
+|Microscopy filters| MicroTardis
+|HPC physics filters | HPCTardis
 |**Data preview**
 |Image preview (.tif) | MicroTardis
 |Spectrum graph (.spc) | MicroTardis
 |**Harvest**
+|Select files to ingest from staging area| Core |
+|Upload file through browser| Core
 |METS ingest (experiment) by web service| Core
 |Experiment ingest by Atom | AtomHarvest
 |Track status of ingest | Ruggedisation
 |Track status of file transfer | Transfer
+|Start file transfers through Virtual Beamline| AS
+|**Authentication**
+|Localdb | Core
+|LDAP | Core
+|AAF | (todo)
+|**Search**
+|Basic per-field search | Core
+|Single search box | Core (optional?)
+|**Stats
+|Experiment and data counts | Core
 
 ### Apps
 Tardis apps are native Django apps which provide chunks of functionality. This is how Tardis can cater to different disciplines, institutions or workflows without containing all the code for everyone in a single download.
