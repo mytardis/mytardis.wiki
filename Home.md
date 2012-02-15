@@ -8,7 +8,7 @@ As of early 2012, the MyTardis community consists of developers from Monash Univ
  * Monash (protein crystallography)
  * Latrobe
  * University of Melbourne (protein crystallography)
- * RMIT "DC Tardis" - high performance computing physics simulations
+ * RMIT "HPC Tardis" - high performance computing physics simulations
  * RMIT "MicroTardis" - microscopy/microanalysis
  * University of Queensland - microscopy/microanalysis
 
