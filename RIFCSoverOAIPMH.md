@@ -84,8 +84,7 @@ Profiles in the RIF-CS gateway. Each Publication Profile will indicate
 how the data from MeCat is mapped in to RIF-CS, including the fields to
 be published and the layout of the entry.
 
-## Making Data Available for
-Harvest[](#Making_Data_Available_for_Harvest)
+## Making Data Available for Harvest[](#Making_Data_Available_for_Harvest)
 
 Data generated at AS and ANSTO is typically copied from the facility to
 an institution, either in an ad-hoc manner such as USB drive, or through
@@ -150,8 +149,7 @@ would require cooperation between various publishing mechanisms, i.e.
 TARDIS, MeerKat, etc., and agreement on who the authorative source is,
 e.g. the Principle Investigator's Institution.
 
-### Finding and linking Party
-entries[](#Finding_and_linking_Party_entries)
+### Finding and linking Party entries[](#Finding_and_linking_Party_entries)
 
 Does ARDC provide a lookup mechanism that would allow clients to find
 Party records based on a unique identifier such as e-mail address? This
@@ -163,8 +161,7 @@ basic text search, and one that can be limited to a particular entry
 type (Party, Collection, Activity, Service), but not one that can search
 particular field types.
 
-### How are entry modifications
-delivered?[](#How_are_entry_modifications_delivered?)
+### How are entry modifications delivered?[](#How_are_entry_modifications_delivered?)
 
 Is the (complete) modified RIF-CS document made available, or is there
 some form of modification entry just detailing the changes?
