@@ -71,8 +71,7 @@ We may also declare MyTARDIS as a Repository in RDA, in which case there
 would also be isLocatedIn / isLocationFor relationships. I'll probably
 leave this to ANDS to decide whether they think this is a good idea.
 
-## Which metadata to make available for
-harvest?[](#Which_metadata_to_make_available_for_harvest?)
+## Which metadata to make available for harvest?[](#Which_metadata_to_make_available_for_harvest?)
 
 The Tardis authorisation mechanism will be used to determine which
 experiments / datasets are made public, however it doesn't answer the
