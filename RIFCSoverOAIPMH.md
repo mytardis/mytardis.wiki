@@ -1,4 +1,4 @@
-# Introduction[](#Introduction)
+# RIF-CS over OAI-PMH
 
 This page discusses the issues and proposed solution for supporting
 harvesting of metadata by ARDC using RIF-CS over OAI-PMH.
