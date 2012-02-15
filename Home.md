@@ -42,14 +42,15 @@ Filters extract metadata from ingested data files. If MyTardis "supports" a data
 |**Data preview**
 |Image preview (.tif) | MicroTardis
 |Spectrum graph (.spc) | MicroTardis
-|**Harvest**
+|**Harvest/ingest/transfer**
 |Select files to ingest from staging area| Core |
 |Upload file through browser| Core
 |METS ingest (experiment) by web service| Core
-|Experiment ingest by Atom | AtomHarvest
+|Dataset ingest by Atom | AtomHarvest
 |Track status of ingest | Ruggedisation
 |Track status of file transfer | Transfer
 |Start file transfers through Virtual Beamline| AS
+|Send email on successful/failed transfer|Transfer
 |**Authentication**
 |Localdb | Core
 |LDAP | Core
@@ -57,7 +58,7 @@ Filters extract metadata from ingested data files. If MyTardis "supports" a data
 |**Search**
 |Basic per-field search | Core
 |Single search box | Core (optional?)
-|**Stats
+|**Stats**
 |Experiment and data counts | Core
 
 ### Apps
