@@ -32,7 +32,7 @@ Filters extract metadata from ingested data files. If MyTardis "supports" a data
 |Group management, ACLs per experiment| Core
 |Make experiment public within MyTardis | Core
 |Publish to tardis.edu.au | ?
-|Publish to Research Data Australia (RIF-CS) | ?
+|Publish to Research Data Australia (RIF-CS) | Core, Mecat-AS, Monash-ANDS
 |Share token with external users | ?
 |**Metadata**
 |Define custom schemas | Core
