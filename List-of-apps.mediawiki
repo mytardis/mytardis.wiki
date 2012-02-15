@@ -28,8 +28,9 @@ Some non-core apps live in the main Github repository. Others (especially skins)
 Developed for physicists using HPC (high-performance computing) facilities at RMIT.
 
 Major features:
-* Filters for VASP, GULP, SIESTA, CRYSTAL simulation packages
-* ''to be completed''
+* Filters for VASP, GULP, SIESTA, CRYSTAL simulation packages plus framework for building custom rules.
+* Publish experiments to ANDS as collections with associated party/activity records
+* Ingestion of datasets from NCI/VPAC/RMIT HPC facilities
 
 === AS (Australian Synchrotron) ===
 Developed for researchers at the Australian Synchrotron.
