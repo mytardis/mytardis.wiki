@@ -23,6 +23,31 @@ Filters extract metadata from ingested data files. If MyTardis "supports" a data
    * Philips XL30 (.tif) - _under development as of January 2012_
  * _to be completed_
 
+### Features 
+| **Feature** | **App** | **Version/fork** |
+|:--|:--|:--
+|**Experiment/dataset organisation**
+|Create experiment and dataset manually | Core |
+|Select files to ingest from staging area| Core |
+|**Access control**
+|Manage group ACLs per experiment| Core
+|Make experiment public within MyTardis | Core
+|Publish to tardis.edu.au | ?
+|Publish to Research Data Australia | ?
+|Share token with external users | ?
+|**Metadata**
+|Define custom schemas | Core
+|Apply filters to extract metadata | Core
+|Microscopy-specific filters| MicroTardis
+|**Data preview**
+|Image preview (.tif) | MicroTardis
+|Spectrum graph (.spc) | MicroTardis
+|**Harvest**
+|METS ingest (experiment) by web service| Core
+|Experiment ingest by Atom | AtomHarvest
+|Track status of ingest | Ruggedisation
+|Track status of file transfer | Transfer
+
 ### Apps
 Tardis apps are native Django apps which provide chunks of functionality. This is how Tardis can cater to different disciplines, institutions or workflows without containing all the code for everyone in a single download.
 
