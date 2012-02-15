@@ -46,7 +46,7 @@ Filters extract metadata from ingested data files. If MyTardis "supports" a data
 |Select files to ingest from staging area| Core |
 |Upload file through browser| Core
 |METS ingest (experiment) by web service| Core
-|Dataset ingest by Atom | AtomHarvest
+|Dataset ingest by Atom | Atom
 |Track status of ingest | Ruggedisation
 |Track status of file transfer | Transfer
 |Start file transfers through Virtual Beamline| AS
