@@ -1,0 +1,33 @@
+There are many ways MyTardis can be extended. The following is a proposed (Feb 2012) system for defining extensions, plugins, enhancements.
+
+===Plugins===
+Plugins are optional pieces of functionality. They can be downloaded, installed in a particular directory, then enabled with a minimum of coding. In many (most?) cases they are provided as Django apps.
+
+==== "Tab app"====
+Experiment-specific functionality presented as an extra tab (alongside Description and Datasets) on the experiment view page.
+====Datafile filter====
+Extracts metadata from one or more datafile formats.
+====Dataset filter====
+Extracts metadata from one or more datafile formats.
+====Ingest plugin====
+Provides ways for data to get in or out of MyTardis. An ingest plugin can sit at any of five stages in the ingest/publish workflow:
+;1 .Receive dataset info
+:Gets triggered somehow, and receives information describing one or more datasets to be ingested.
+;2. Ingest datasets
+:Unpacks information about datasets, and creates experiments and/or datasets.
+;3. Transfer data
+:Gets data transferred to the MyTardis store
+;4 .Extract metadata
+:(Filters, as described above)
+;5. Publish metadata
+:Provides information about experiments/datasets to the outside world. Can be push/pull, encrypted or not...
+====Theme/skin====
+Customises the look and feel of MyTardis, perhaps to provide institutional branding.
+====Storage Protocol====
+Connects MyTardis to different storage mechanisms.
+====Authentication
+Provides different authentication protocols.
+====Infrastructure/middleware====
+To be defined. (Eg, provides functionality like monitoring transfers or ingests, does reporting, etc)
+====Full (Django) App====
+An unspecified Django app that could do anything. (Many apps are in this category at the moment. The goal is to decompose, or redefine them to fit in the above categories).
