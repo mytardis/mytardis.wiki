@@ -10,17 +10,7 @@ Extracts metadata from one or more datafile formats.
 ====Dataset filter====
 Extracts metadata from one or more datafile formats.
 ====Ingest plugin====
-Provides ways for data to get in or out of MyTardis. An ingest plugin can sit at any of five stages in the ingest/publish workflow:
-;1 .Receive dataset info
-:Gets triggered somehow, and receives information describing one or more datasets to be ingested.
-;2. Ingest datasets
-:Unpacks information about datasets, and creates experiments and/or datasets.
-;3. Transfer data
-:Gets data transferred to the MyTardis store
-;4 .Extract metadata
-:(Filters, as described above)
-;5. Publish metadata
-:Provides information about experiments/datasets to the outside world. Can be push/pull, encrypted or not...
+Provides ways for data to get in or out of MyTardis. An ingest plugin can sit at any of five stages in the ingest/publish workflow, described below.
 ====Theme/skin====
 Customises the look and feel of MyTardis, perhaps to provide institutional branding.
 ====Storage Protocol====
@@ -31,3 +21,19 @@ Provides different authentication protocols.
 To be defined. (Eg, provides functionality like monitoring transfers or ingests, does reporting, etc)
 ====Full (Django) App====
 An unspecified Django app that could do anything. (Many apps are in this category at the moment. The goal is to decompose, or redefine them to fit in the above categories).
+
+
+===Ingest plugins===
+;1 .Receive dataset info
+:Gets triggered somehow, and receives information describing one or more datasets to be ingested.
+;2. Ingest datasets
+:Unpacks information about datasets, and creates experiments and/or datasets.
+;3. Transfer data
+:Gets data transferred to the MyTardis store
+;4 .Extract metadata
+:(Filters, as described above)
+;5. Publish metadata
+:Provides information about experiments/datasets to the outside world. Can be push/pull, encrypted or not...
+
+These five stages are summarised in this diagram. The rounded rectangles represent functionality from existing apps, theoretically decomposed into this structure.
+
