@@ -25,7 +25,7 @@ Provides ways for data to get in or out of MyTardis. An ingest plugin can sit at
 Customises the look and feel of MyTardis, perhaps to provide institutional branding.
 ====Storage Protocol====
 Connects MyTardis to different storage mechanisms.
-====Authentication
+====Authentication====
 Provides different authentication protocols.
 ====Infrastructure/middleware====
 To be defined. (Eg, provides functionality like monitoring transfers or ingests, does reporting, etc)
