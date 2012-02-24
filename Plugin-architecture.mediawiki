@@ -35,5 +35,4 @@ An unspecified Django app that could do anything. (Many apps are in this categor
 ;5. Publish metadata
 :Provides information about experiments/datasets to the outside world. Can be push/pull, encrypted or not...
 
-These five stages are summarised in this diagram. The rounded rectangles represent functionality from existing apps, theoretically decomposed into this structure.
-
+These five stages are summarised in [http://dl.dropbox.com/u/767553/Tardis%20ingest%20plugins.png this diagram]. The rounded rectangles represent functionality from existing apps, theoretically decomposed into this structure.
