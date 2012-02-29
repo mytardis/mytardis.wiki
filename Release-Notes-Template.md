@@ -2,8 +2,8 @@ The purpose of this document is to describe the new features and potential issue
 
 ## Release Information
 
-* Version Number: 
-* Release Date:
+* Version number: 
+* Release date:
 * Short Description: Please in one or two sentences explain what is the most important feature which encourage a user to upgrade to this version.
 * Contact Information: Who is the best person to contact about this release if as a user I had a issue in the installing or using the new features.
 
