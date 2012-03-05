@@ -1,7 +1,5 @@
 (todo: correct markup, links. see individual 'todo's inline)
 
-The purpose of this document is to describe the new features and potential issues in a new release of MyTardis. For a new release please complete the following sections.
-
 ## Release Information
 
 * Version number: 2.5
