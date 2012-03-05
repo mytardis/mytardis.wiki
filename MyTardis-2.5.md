@@ -25,7 +25,7 @@ Since this is the first tagged release of MyTardis. Here's a comprehensive rundo
 (todo: each of these should have a wiki page..)
 
 * METS xml metadata ingest
-* Staging mount interface
+* Staging mount 'create experiment' interface
 * Dataset file upload (uploadify)
 * Extensible parameter system
 * Experiment access controls and sharing
