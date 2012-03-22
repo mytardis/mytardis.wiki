@@ -48,4 +48,7 @@ Major features:
 === Atom ===
 Developed for pull-based ingestion of datasets. Allows new datasets to be loaded by periodically reading from an Atom feed.
 
-* [https://github.com/tjdett/mytardis-app-atom GitHub repo]
+* [https://github.com/tjdett/mytardis-app-atom Tim Dettrick's version]
+* [https://github.com/stevage/mytardis-app-atom/tree/microtardis Steve Bennett's version] (adds customisability, features)
+
+See either of those sites for documentation.
