@@ -5,8 +5,9 @@ As of early 2012, the MyTardis community consists of developers from Monash Univ
 ### Deployments/development sites
 (_This list subject to wild inaccuracy - please update_)
 
- * Monash (protein crystallography)
- * Monash MCEM (pilot deployment in microscopy)
+ * [Monash (protein crystallography)](https://mytardis.its.monash.edu.au)
+ * [NeCTAR Characterisation Virtual Lab - Monash Biomedical Imaging](http://115.146.85.247/)
+ * [Monash (Proteomics)](http://vera183.its.monash.edu.au)
  * Latrobe
  * University of Melbourne (protein crystallography)
  * RMIT "HPC Tardis" - high performance computing physics simulations
