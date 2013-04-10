@@ -25,7 +25,7 @@ A guide was written that explains how to implement filters for metadata extracti
    * EDAX Genesis spectrum file (.spc)
    * Moran Scientific spectrum file (.spt)
    * Philips XL30 (.tif) - _under development as of January 2012_
-   * [Hitachi S570](https://github.com/steveandroulakis/bioformatsimage-mytardis-filter)
+   * [Hitachi S570](https://github.com/steveandroulakis/bioformatsimage-mytardis-filter) (dm3, bioformats)
    * [JEOL SEM](https://github.com/mytardis/mytardis/blob/master/tardis/tardis_portal/filters/jeolsem.py)
  * Structural Biology
    * [Diffraction Images](https://github.com/mytardis/mytardis/blob/master/tardis/tardis_portal/filters/diffractionimage.py)
