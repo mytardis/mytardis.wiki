@@ -17,13 +17,21 @@ As of early 2012, the MyTardis community consists of developers from Monash Univ
 ### Filters
 Filters extract metadata from ingested data files. If MyTardis "supports" a data file format, it means there is a filter for it.
 
+A guide was written that explains how to implement filters for metadata extraction in MyTardis. The example used is a simple word count on uploaded text files. [Filter Guide (PDF)](https://dl.dropbox.com/u/172498/MSS-WritingFiltersforMyTardis.pdf)
+
  * Microscopy
    * FEI Quanta 200 (.tif)
    * FEI Nova NanoSEM 200 (.tif)
    * EDAX Genesis spectrum file (.spc)
    * Moran Scientific spectrum file (.spt)
    * Philips XL30 (.tif) - _under development as of January 2012_
- * _to be completed_
+   * [Hitachi S570](https://github.com/steveandroulakis/bioformatsimage-mytardis-filter)
+   * [JEOL SEM](https://github.com/mytardis/mytardis/blob/master/tardis/tardis_portal/filters/jeolsem.py)
+ * Structural Biology
+   * [Diffraction Images](https://github.com/mytardis/mytardis/blob/master/tardis/tardis_portal/filters/diffractionimage.py)
+ * Magnetoencephalography / EEG
+   * Implementation of [MNE Python package](http://martinos.org/mne/mne-python.html), talk to Cyrus Keong @ VeRSI
+
 
 ### Features 
 | **Feature** | **App** | **Version/fork** |
