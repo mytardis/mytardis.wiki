@@ -12,7 +12,7 @@ As of early 2012, the MyTardis community consists of developers from Monash Univ
  * University of Melbourne (protein crystallography)
  * RMIT "HPC Tardis" - high performance computing physics simulations
  * RMIT "MicroTardis" - microscopy/microanalysis
- * University of Queensland - microscopy/microanalysis
+ * [University of Queensland "Mirage" - microscopy/microanalysis](https://mirage.cmm.uq.edu.au)
 
 ### Filters
 Filters extract metadata from ingested data files. If MyTardis "supports" a data file format, it means there is a filter for it.
