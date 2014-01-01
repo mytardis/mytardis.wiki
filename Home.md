@@ -1,6 +1,6 @@
 Welcome to the MyTardis GitHub repository. This wiki contains information for developers, ideas about features under development, and information about the MyTardis community itself. For installation instructions, user documentation and documentation of existing features, see <http://mytardis.readthedocs.org/en/latest/index.html>
 
-As of early 2012, the MyTardis community consists of developers from Monash University, VeRSI, RMIT University, University of Queensland, Latrobe University, the Australian Synchrotron, [Intersect](http://www.intersect.org.au) and probably others. New developers are welcome: join the mailing list at <http://groups.google.com/group/tardis-devel>
+As of early 2012, the MyTardis community consists of developers from Monash University, VeRSI, RMIT University, University of Queensland, La Trobe University, the Australian Synchrotron, [Intersect](http://www.intersect.org.au) and probably others. New developers are welcome: join the mailing list at <http://groups.google.com/group/tardis-devel>
 
 ### Deployments/development sites
 (_This list subject to wild inaccuracy - please update_)
@@ -8,7 +8,7 @@ As of early 2012, the MyTardis community consists of developers from Monash Univ
  * [Monash (protein crystallography)](https://mytardis.its.monash.edu.au)
  * [NeCTAR Characterisation Virtual Lab - Monash Biomedical Imaging](http://115.146.85.247/)
  * [Monash (Proteomics)](http://vera183.its.monash.edu.au)
- * Latrobe
+ * La Trobe University
  * University of Melbourne (protein crystallography)
  * RMIT "HPC Tardis" - high performance computing physics simulations
  * RMIT "MicroTardis" - microscopy/microanalysis
