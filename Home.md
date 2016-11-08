@@ -1,4 +1,4 @@
-Welcome to the MyTardis GitHub repository. This wiki contains information for developers, ideas about features under development, and information about the MyTardis community itself. For installation instructions, user documentation and documentation of existing features, see <http://mytardis.readthedocs.org/en/latest/index.html>
+Welcome to the [MyTardis](http://www.mytardis.org/) GitHub repository. This wiki contains information for developers, ideas about features under development, and information about the MyTardis community itself. For installation instructions, user documentation and documentation of existing features, see <http://mytardis.readthedocs.org/en/latest/index.html>
 
 As of early 2012, the MyTardis community consists of developers from Monash University, VeRSI, RMIT University, University of Queensland, La Trobe University, the Australian Synchrotron, [Intersect](http://www.intersect.org.au) and probably others. New developers are welcome: join the mailing list at <http://groups.google.com/group/tardis-devel>
 
