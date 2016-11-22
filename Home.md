@@ -12,7 +12,7 @@ main web page <http://www.mytardis.org/>
 For documentation and installation instructions for MyTardis please
 see <http://mytardis.readthedocs.org/en/latest/>.
 
-There is an active Slack Community as well. Please contact as via
+There is an active Slack Community as well. Please contact us via
 <http://www.mytardis.org/> to get invited.
 
 
@@ -22,9 +22,11 @@ There is a video conference catch up once a month, usually the first
 Wednesday of the month.
 For details please see the [public calendar](https://calendar.google.com/calendar/embed?src=monash.edu_dip851138v51p1j9m4dgfc4cug%40group.calendar.google.com&ctz=Australia/Sydney).
 
+
 #### Upcoming meetings
 
 * [[7th December 2016 - Agenda]]
+
 
 ### Apps
 Apps can provide additional functionality that cater to different 
