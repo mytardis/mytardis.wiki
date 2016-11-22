@@ -9,4 +9,5 @@ Please add your items and how long they should take
 * Proposals
   * About page - 5 mins
   * Authentication - 10 mins
-  * Metadata editing - 10 mins
+  * Schema management - 10 mins
+  * Settings categories - 5 mins
