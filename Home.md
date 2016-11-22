@@ -1,80 +1,44 @@
-Welcome to the [MyTardis](http://www.mytardis.org/) GitHub repository. This wiki contains information for developers, ideas about features under development, and information about the MyTardis community itself. For installation instructions, user documentation and documentation of existing features, see <http://mytardis.readthedocs.org/en/latest/index.html>
+### Welcome to the [MyTardis](http://www.mytardis.org/) Community Wiki
 
-As of early 2012, the MyTardis community consists of developers from Monash University, VeRSI, RMIT University, University of Queensland, La Trobe University, the Australian Synchrotron, [Intersect](http://www.intersect.org.au) and probably others. New developers are welcome: join the mailing list at <http://groups.google.com/group/tardis-devel>
+This is the place to collect information about community efforts and 
+resources, organise meetings and meeting agendas.
 
-### Deployments/development sites
-(_This list subject to wild inaccuracy - please update_)
+Everyone is welcome to contribute, all you need is a GitHub 
+account.
 
- * [Monash (protein crystallography)](https://mytardis.its.monash.edu.au)
- * [NeCTAR Characterisation Virtual Lab - Monash Biomedical Imaging](http://115.146.85.247/)
- * [Monash (Proteomics)](http://vera183.its.monash.edu.au)
- * La Trobe University
- * University of Melbourne (protein crystallography)
- * RMIT "HPC Tardis" - high performance computing physics simulations
- * RMIT "MicroTardis" - microscopy/microanalysis
- * [University of Queensland "Mirage" - microscopy/microanalysis](https://mirage.cmm.uq.edu.au)
+For general information about the MyTardis project, please see the
+main web page <http://www.mytardis.org/>
 
-### Filters
-Filters extract metadata from ingested data files. If MyTardis "supports" a data file format, it means there is a filter for it.
+For documentation and installation instructions for MyTardis please
+see <http://mytardis.readthedocs.org/en/latest/>.
 
-A guide was written that explains how to implement filters for metadata extraction in MyTardis. The example used is a simple word count on uploaded text files. [Filter Guide (PDF)](https://dl.dropbox.com/u/172498/MSS-WritingFiltersforMyTardis.pdf)
-
- * Microscopy
-   * FEI Quanta 200 (.tif)
-   * FEI Nova NanoSEM 200 (.tif)
-   * EDAX Genesis spectrum file (.spc)
-   * Moran Scientific spectrum file (.spt)
-   * Philips XL30 (.tif) - _under development as of January 2012_
-   * [Hitachi S570](https://github.com/steveandroulakis/bioformatsimage-mytardis-filter) (dm3, bioformats)
-   * [JEOL SEM](https://github.com/mytardis/mytardis/blob/master/tardis/tardis_portal/filters/jeolsem.py)
- * Structural Biology
-   * [Diffraction Images](https://github.com/mytardis/mytardis/blob/master/tardis/tardis_portal/filters/diffractionimage.py)
- * Magnetoencephalography / EEG
-   * Implementation of [MNE Python package](http://martinos.org/mne/mne-python.html), talk to Cyrus Keong @ VeRSI
+There is an active Slack Community as well. Please contact as via
+<http://www.mytardis.org/> to get invited.
 
 
-### Features 
-| **Feature** | **App** | **Version/fork** |
-|:--|:--|:--
-|**Experiment/dataset organisation**
-|Create experiment and dataset manually | Core |
-|**Access control**
-|Group management, ACLs per experiment| Core
-|Make experiment public within MyTardis | Core
-|Publish to tardis.edu.au | ?
-|Publish to Research Data Australia (RIF-CS) | Core, Mecat-AS, Monash-ANDS, HPCTardis
-|Share token with external users | ?
-|**Metadata**
-|Define custom schemas | Core
-|Apply filters to extract metadata | Core
-|Microscopy filters| MicroTardis
-|HPC physics filters | HPCTardis
-|**Data preview**
-|Image preview (.tif) | MicroTardis
-|Spectrum graph (.spc) | MicroTardis
-|**Harvest/ingest/transfer**
-|Select files to ingest from staging area| Core |
-|Upload file through browser| Core
-|METS ingest (experiment) by web service| Core
-|Dataset ingest by Atom | Atom
-|Track status of ingest | Ruggedisation
-|Track status of file transfer | Transfer
-|Start file transfers through Virtual Beamline| AS
-|Send email on successful/failed transfer|Transfer
-|**Authentication**
-|Localdb | Core
-|LDAP | Core
-|AAF | (todo)
-|**Search**
-|Basic per-field search | Core
-|Single search box | Core (optional?)
-|**Stats**
-|Experiment and data counts | Core
+### Meetings
+
+There is a video conference catch up once a month, usually the first 
+Wednesday of the month.
+For details please see the [public calendar](https://calendar.google.com/calendar/embed?src=monash.edu_dip851138v51p1j9m4dgfc4cug%40group.calendar.google.com&ctz=Australia/Sydney).
+
+#### Upcoming meetings
+
+* [[7th December 2016 - Agenda]]
 
 ### Apps
-Tardis apps are native Django apps which provide chunks of functionality. This is how Tardis can cater to different disciplines, institutions or workflows without containing all the code for everyone in a single download.
+Apps can provide additional functionality that cater to different 
+disciplines, institutions or workflows.
 
-* [[List of apps]]
+[[Apps]]
 
-### Ideas under development
- * [[Status reporting]]
+
+### Filters
+Filters can provide support for different file formats
+
+[[Filters]]
+
+
+### Proposals for future development
+
+[Proposals](https://github.com/mytardis/mytardis/labels/proposal)
