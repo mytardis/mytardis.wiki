@@ -2,4 +2,4 @@
 
 [[Filters]]
 
-[[Proposals]]
+[Proposals](https://github.com/mytardis/mytardis/labels/proposal)
