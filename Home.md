@@ -25,8 +25,11 @@ For details please see the [public calendar](https://calendar.google.com/calenda
 
 #### Upcoming meetings
 
-* [[7th December 2016 - Agenda]]
+* January 2017 details TBA
 
+#### Past meetings
+
+* [[7th December 2016 - Agenda and Minutes]]
 
 ### Apps
 Apps can provide additional functionality that cater to different 
