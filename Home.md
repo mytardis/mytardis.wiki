@@ -25,7 +25,7 @@ For details please see the [public calendar](https://calendar.google.com/calenda
 
 #### Upcoming meetings
 
-* January 2017 details TBA
+* [[1st February 2017 - Draft agenda]]
 
 #### Past meetings
 
