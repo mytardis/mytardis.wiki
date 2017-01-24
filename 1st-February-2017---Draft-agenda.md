@@ -4,5 +4,5 @@
 
 * Welcome
 * Updates
-* Proposals - [List of active proposal](https://github.com/mytardis/mytardis/labels/proposal)
+* Proposals - [List of active proposals](https://github.com/mytardis/mytardis/labels/proposal)
 * Other topics
