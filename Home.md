@@ -25,10 +25,11 @@ For details please see the [public calendar](https://calendar.google.com/calenda
 
 #### Upcoming meetings
 
-* [[1st February 2017 - Draft agenda]]
+* [[12th April 2017 - Draft agenda]]
 
 #### Past meetings
 
+* [[1st February 2017 - Draft agenda]]
 * [[7th December 2016 - Agenda and Minutes]]
 
 ### Apps
