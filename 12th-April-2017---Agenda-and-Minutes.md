@@ -37,6 +37,7 @@ David: As described on Slack (https://mytardis.slack.com/archives/C03MF3GHD/p149
 
 Grischa: No new proposals have been added recently.
 
+Ian: We should wait until Nick returns to discuss Grischa's BDD / Jasmine proposal.
 
 Grischa: Closed the "Docker demo" pull request.  An alternative approach will be proposed soon.
 
