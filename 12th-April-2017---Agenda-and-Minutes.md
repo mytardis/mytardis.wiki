@@ -51,6 +51,7 @@ James: We had a similar request recently for more flexible representations of me
 James: Planning to write a proposal on resolving disagreements in Pull Requests etc.
 
 Grischa: Stalled Pull Requests waste time trying to determine how to resolve disagreements.
+
 James: Proposal will consider ways to resolve disagreements more quickly, e.g. having a democratically elected dispute resolution committee which can vote if the disagreement can't be resolved in other ways.
 
 James: Sometimes it's not easy to prioritise rewriting a Pull Request (PR) in a different way in response to a request for a significant change.  This is not necessarily because the PR author strongly dislikes the suggested change - it could be because rewriting contributions to open source projects is not a priority for the PR author's employer, given specific funding for other projects.
