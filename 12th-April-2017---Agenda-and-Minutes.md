@@ -37,14 +37,22 @@ David: As described on Slack (https://mytardis.slack.com/archives/C03MF3GHD/p149
 
 Grischa: No new proposals have been added recently.
 
+
 Grischa: Closed the "Docker demo" pull request.  An alternative approach will be proposed soon.
+
 Ian: Suggested that Grischa look at his docker-mytardis repository
 
+
 Ian: Will write a proposal for improving representation of detailed XML metadata in MyTardis.
+
 James: We had a similar request recently for more flexible representations of metadata.  Different users from the same facility couldn't agree on how many metadata fields they wanted to see for FCS (Flow Cytometry) files, so we considered adding a CSV file including the full set of metadata for users who want to see more than the default metadata summary.
 
+
 James: Planning to write a proposal on resolving disagreements in Pull Requests etc.
+
 Grischa: Stalled Pull Requests waste time trying to determine how to resolve disagreements.
 James: Proposal will consider ways to resolve disagreements more quickly, e.g. having a democratically elected dispute resolution committee which can vote if the disagreement can't be resolved in other ways.
+
 James: Sometimes it's not easy to prioritise rewriting a Pull Request (PR) in a different way in response to a request for a significant change.  This is not necessarily because the PR author strongly dislikes the suggested change - it could be because rewriting contributions to open source projects is not a priority for the PR author's employer, given specific funding for other projects.
+
 Ian: We can relate to the difficulty of prioritising open source contributions over work on funded projects.
