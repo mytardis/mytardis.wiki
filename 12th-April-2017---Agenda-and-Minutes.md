@@ -40,7 +40,7 @@ Grischa: No new proposals have been added recently.
 
 Grischa: Closed the "Docker demo" pull request.  An alternative approach will be proposed soon.
 
-Ian: Suggested that Grischa look at his docker-mytardis repository
+Ian: Suggested that Grischa look at his docker-mytardis repository.
 
 
 Ian: Will write a proposal for improving representation of detailed XML metadata in MyTardis.
