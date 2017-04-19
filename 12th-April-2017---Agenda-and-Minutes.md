@@ -51,7 +51,7 @@ James: We had a similar request recently for more flexible representations of me
 
 James: Planning to write a proposal on resolving disagreements in Pull Requests etc.
 
-Grischa: Stalled Pull Requests waste time trying to determine how to resolve disagreements.
+Grischa: Stalled Pull Requests waste time trying to determine how to resolve disagreements. Should consider time limits on decisions.
 
 James: Proposal will consider ways to resolve disagreements more quickly, e.g. having a democratically elected dispute resolution committee which can vote if the disagreement can't be resolved in other ways.
 
