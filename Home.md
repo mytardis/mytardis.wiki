@@ -25,7 +25,7 @@ For details please see the [public calendar](https://calendar.google.com/calenda
 
 #### Upcoming meetings
 
-* TBA
+* [[17th May 2017 - Agenda]]
 
 #### Past meetings
 
