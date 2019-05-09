@@ -7,7 +7,7 @@ http://mytardis.readthedocs.io/en/develop/admin/filters.html
 
 Here is a list of filters you can use in MyTardis.
 
- * For Microscopy, the Bioformats filter <https://github.com/keithschulze/mytardisbf>
+ * For Microscopy, the Bioformats filter <https://github.com/mytardis/mytardisbf>
    * FEI Quanta 200 (.tif)
    * FEI Nova NanoSEM 200 (.tif)
    * EDAX Genesis spectrum file (.spc)
